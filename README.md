@@ -39,8 +39,10 @@ I build full-stack web applications and multiplayer games, and I am looking for 
 
 | Project | What it is | Stack |
 |---|---|---|
+| [A Small World](https://ihorutochkin.pages.dev) | My portfolio as a tiny 3D planet you can walk around. Each landmark opens a section. A web-sized echo of my long-term project *Kindness Simulator*: here, flowers bloom where you walk. | React, TypeScript, Three.js, Cloudflare |
 | [LowPolyFPS](https://github.com/IhorUtochkin/LowPolyFPS) | First-person shooter | Unity, C# |
 | [2d-top-down](https://github.com/IhorUtochkin/2d-top-down) | 2D pixel-art top-down game | Unity, C# |
+
 
 ### 🌱 Currently learning
 
